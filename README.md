@@ -67,4 +67,4 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In **House_price_prediction** model **predicts**  the **Price of the house** .
 
---> In model **trget_input = 
+--> In model **trget_input = house_price**
