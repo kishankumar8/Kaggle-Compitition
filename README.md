@@ -73,5 +73,6 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> model **mse = 88 %** .
 
---> model **r2_score = 84 %**
+--> model **r2_score = 84 %** .
+
 
