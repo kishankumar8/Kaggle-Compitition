@@ -58,7 +58,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 -->In model use **acccurcy_score** , **classifiction_report** for model Accuracy .
 
---> **Accuracy** of the model = **89 % ** .
+--> **Accuracy** of the model = **89 %** .
 
 
 # 5. House_price_prediction .
@@ -71,5 +71,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In model use **Mean_square_error (mse)** and **r2_score** for model **efficiency and Accuracy** .
 
--->  model **mse = 88 %** .
+--> model **mse = 88 %** .
+
+--> model **r2_score = 84 %**
 
