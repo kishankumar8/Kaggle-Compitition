@@ -69,5 +69,5 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In model **trget_input = house_price** .
 
---> In model use **Mean_square_error (mse)** and **r2_score**
+--> In model use **Mean_square_error (mse)** and **r2_score** for model **efficiency nd ccurcy**
 
