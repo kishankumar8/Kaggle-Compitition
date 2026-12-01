@@ -71,3 +71,5 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In model use **Mean_square_error (mse)** and **r2_score** for model **efficiency and Accuracy** .
 
+--> mse
+
