@@ -69,7 +69,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In model **target_input = Sale_price** .
 
---> In model use **Mean_square_error (mse)** and **r2_score** for model **efficiency and Accuracy** .
+--> In model use **Mean_square_error (mse)** and **r2_score** for checking model **efficiency and Accuracy** .
 
 --> model **mse = 84 %** .
 
