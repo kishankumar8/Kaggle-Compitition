@@ -77,5 +77,5 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 # 5. Predict_Airline_satisfaction .
 
---> In  **Airline_satisfaction** I impliment a ML model that **predicts** the **Stisfction of the irline** using **
+--> In  **Airline_satisfaction** I impliment a ML model that **predicts** the **Satisfaction of the Airline** using **
 
