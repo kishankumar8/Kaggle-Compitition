@@ -35,7 +35,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> Model **r2_score = 88 %** .
 
 
-# 3. spaceship_transported_prediction .
+# 2. spaceship_transported_prediction .
 
 --> In **Spaceship dataset** I implement a ML model using **LogisticRegression** .
 
@@ -48,7 +48,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 -->  **Accuracy** of the Model = **77 %**
 
 
-# 4. Electric_vehicle_purchase .
+# 3. Electric_vehicle_purchase .
 
 --> In **Electric_vehicle_purchase** I Imlement a ML model that **predict** purchases of **electric_vehicle** using **RandomForestClassifier** .
 
