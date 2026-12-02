@@ -61,7 +61,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> **Accuracy** of the model = **89 %** .
 
 
-# 5. House_price_prediction .
+# 4. House_price_prediction .
 
 --> In **House_price_prediction** I implement a ML model that **predict**  the **Price of the house** using **Randomforestregressor** .
 
@@ -76,4 +76,4 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> model **r2_score = 88 %** .
 
 
-# 6. 
+# 5. 
