@@ -76,4 +76,4 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> model **r2_score = 88 %** .
 
 
-# 5. Airline_satisfction
+# 5. Airline_satisfaction
