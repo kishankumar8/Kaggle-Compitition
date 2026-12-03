@@ -78,4 +78,4 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In model **target_input = Satisfaction** .
 
---> In model use **accuracy_score**,**and **cunfusion_matrix** for checking model **efficiency and Accuracy** .
+--> In model use **accuracy_score**,**F1_scoreand **cunfusion_matrix** for checking model **efficiency and Accuracy** .
