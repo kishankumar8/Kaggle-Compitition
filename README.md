@@ -78,4 +78,4 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In model **target_input = Satisfaction** .
 
---> In model use **Mean_squar** and **r2_score** for checking model **efficiency and Accuracy** .
+--> In model use **Mean_** and **r2_score** for checking model **efficiency and Accuracy** .
