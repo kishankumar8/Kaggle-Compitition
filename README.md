@@ -82,7 +82,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> model **Accuracy = 86 %**
 
---> model **F1_
+--> model **F1_score
 
 
 # 6.
