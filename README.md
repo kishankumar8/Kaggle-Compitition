@@ -80,5 +80,6 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 --> In  **Airline_satisfaction**  model  **predicts** the **Satisfaction of the Airline_Passenger** .
 
--->> In model **target_input = Satisfaction** .
+--> In model **target_input = Satisfaction** .
+
 
