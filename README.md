@@ -28,8 +28,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> In model **Target input = SalePrice
 --> In model use **Mean_square_error (mse)** and **r2_score** for cng **model efficiecy** .
 
---> Model **MSE = 84 %** .
-
+--> Model **MSE = 84 %*
 --> Model **r2_score = 8
 
 
