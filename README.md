@@ -20,8 +20,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> **Accuracy** of the model is **77 %**
 
 
-# 2. House_price_prediction .
-
+# 2. House_price_predictio
 --> In **House_price_Prediction** I imlement a ML model usi
 --> In this ML model predicts the price of the 
 --> In model **Target input = SalePrice
