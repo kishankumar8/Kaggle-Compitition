@@ -24,7 +24,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> In **House_price_Prediction** I imlement a ML model usi
 --> In this ML model predicts the price of the 
 --> In model **Target input = SalePrice
---> In model use **Mean_square_error (mse)** and **r2_score** for cng **model efficiecy**
+--> In model use **Mean_square_e (mse)** and **r2_score** for cng **model efficiecy**
 --> Model **MSE = 8
 --> Model **r2_sc
 
