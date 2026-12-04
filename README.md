@@ -24,7 +24,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> In **House_price_Prediction** I imlement amodel usi
 --> In this ML model predicts the price of the 
 --> In model **Target input = SalePrice
---> In model use **Mean_square_e (m and **r2_score** for cng **model efficiecy**
+--> In model use an_square_e (m and **r2_score** for cng **model efficiecy**
 -->
 
 # 2. spaceship_transported_prediction .
