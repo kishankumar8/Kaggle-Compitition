@@ -25,7 +25,6 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> In this ML model predicts the price of the 
 --> In model **Target inp SalePrice
 --> In model use an_square_e (m and **r2_score** for cng **model efficiecy**
--->
 
 # 2. spaceship_transported_prediction .
 
