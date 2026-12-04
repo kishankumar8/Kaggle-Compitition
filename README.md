@@ -26,7 +26,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> In model **Target input = SalePrice
 --> In model use **Mean_square_e (m and **r2_score** for cng **model efficiecy**
 --> Model
--->
+-
 
 # 2. spaceship_transported_prediction .
 
