@@ -23,7 +23,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 # 2. House_price_predictio
 --> In **House_price_Prediction** I imlement amodel usi
 --> In this ML model predicts the pr
---> In model *
+--> In mod
 
 
 # 2. spaceship_transported_prediction .
