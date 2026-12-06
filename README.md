@@ -20,8 +20,8 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> **Accuracy** of the model is **77 %**
 
 
-# 2. House_price_predi
---> In **House_price_Pre
+# 2. House_price_pred
+--> In **House_price_P
 
 
 # 2. spaceship_transported_prediction .
