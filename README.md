@@ -21,7 +21,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 
 
 # 2. House_price_pred
---> In **House_price_P
+--> In **House_pric
 
 
 # 2. spaceship_transported_prediction .
