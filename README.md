@@ -20,7 +20,7 @@ In this repository i upload all my kaggle machine learning (ML) compititions and
 --> **Accuracy** of the model is **77 %**
 
 
-# 2. H
+# 2.
 
 
 # 2. spaceship_transported_prediction .
